@@ -57,4 +57,4 @@ These are on every follow keyframe (select it in the timeline), and smart preset
 
 - Presets added before 1.5.7 do not have the terrain check. Delete and re-apply them.
 - If a shot is close but not right, change it on the timeline instead of re-applying: the preset is only a first draft.
-- The cutaway and "show hands" do not apply in the OBS offscreen recorder; use the normal export for them.
+- The cutaway does not apply in the OBS offscreen recorder; use the normal export for it.
