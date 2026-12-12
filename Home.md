@@ -2,7 +2,7 @@
 
 **VS Director Fork** is a community fork of [VS Director](https://github.com/vscn-studio/vs_director) by HansJack (VSCN-Studio). It lets you record your Vintage Story gameplay as a replay, fly a camera through that replay, build shots on a timeline, and export the result as a video.
 
-All core features (replay recording, camera paths, timeline, follow cameras, video export) are the original author's work. The fork adds server-wide recording, voice capture, 140+ camera presets, weapon camera shots, smaller replay files, terrain for replays watched far away, and many fixes.
+All core features (replay recording, camera paths, timeline, follow cameras, video export) are the original author's work. The fork adds server-wide recording, voice capture, 150+ camera presets (30+ smart presets that plan the shots for you), weapon camera shots, cameras that keep terrain out of the view, fast timeline seeking, smaller replay files, terrain for replays watched far away, and many fixes.
 
 - ModDB page: https://mods.vintagestory.at/vsdirectorfork
 - Source: https://github.com/HanosThePlacid/vs_director
@@ -18,15 +18,25 @@ Read the pages in this order the first time. Each page is a step-by-step walkthr
 4. [[Watching a Replay]]: open a replay, move around in it, and control time.
 5. [[The Replay Workspace]]: the panels, the timeline, tracks and keyframes.
 6. [[Camera Presets]]: the preset browser and the most useful presets.
-7. [[Weapon Shots]]: cinematic shots built around a player's weapon or gun.
-8. [[Camera Tools Outside Replays]]: saved cameras, camera paths and follow cameras in the live game.
-9. [[Exporting Video]]: MP4 export with FFmpeg, and recording with OBS.
-10. [[Voice Capture]]: getting voice chat into replays and exports.
-11. [[Server Recordings]]: staff tool that records every player on a server.
-12. [[Replays From Other Worlds and Servers]]: watching a replay somewhere other than where it was recorded.
-13. [[Server Permissions]]: who may use which camera features on a server.
-14. [[Settings Reference]]: what the important settings do.
-15. [[Troubleshooting]]: common problems and how to fix them.
+7. [[Smart Presets]]: presets that read the replay and direct the shots (tree felling, hunting, cave dive, duel...), plus trail camera, first person with hands and cutaway.
+8. [[Weapon Shots]]: cinematic shots built around a player's weapon or gun.
+9. [[Camera Tools Outside Replays]]: saved cameras, camera paths and follow cameras in the live game.
+10. [[Exporting Video]]: MP4 export with FFmpeg, and recording with OBS.
+11. [[Voice Capture]]: getting voice chat into replays and exports.
+12. [[Server Recordings]]: staff tool that records every player on a server.
+13. [[Replays From Other Worlds and Servers]]: watching a replay somewhere other than where it was recorded.
+14. [[Server Permissions]]: who may use which camera features on a server.
+15. [[Settings Reference]]: what the important settings do.
+16. [[Troubleshooting]]: common problems and how to fix them.
+
+## What's new in 1.5.7
+
+- 10+ new smart presets: tree felling, mining, hunting, cave dive, cave cross-section, journey, farming, group arrival, reaction, duel, and 3 mood packs. See [[Smart Presets]].
+- Every preset camera keeps rock, trunks, leaves and grass out of the view, without jitter.
+- New follow options: **Trail camera**, **First person: show hands**, **Cutaway**.
+- Much faster timeline seeking (Settings → Replay → "Jumping on the timeline", Fast by default).
+- Held lanterns and torches light up in replays; weather is recorded.
+- Server tools: player access (`/directoraccess`), anti-peeking, live spectate.
 
 ## Requirements at a glance
 

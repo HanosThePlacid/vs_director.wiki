@@ -23,6 +23,24 @@ When the server runs VS Director, it decides which director features each player
 | `vsdirector.through-wall-outlines` | Outlines through walls |
 | `vsdirector.offscreen-current` / `vsdirector.offscreen-sources` | Offscreen rendering |
 | `vsdirector.server-replays` | Server recordings window |
+| `vsdirector.see-underground` | Replays show all recorded terrain and the free camera may enter solid ground (without it: anti-peeking) |
+| `vsdirector.spectate-inventory` | See the hotbar and backpack of a live-spectated player |
+
+## Player access mode
+
+`/directoraccess` (needs `controlserver`) sets what ordinary players get without any privilege:
+
+- `/directoraccess off`: nothing.
+- `/directoraccess safe [distance]`: free camera, follow cameras, replays and spectating, but every camera pose stays out of blocks (partial blocks too) and within `distance` blocks of the player.
+- `/directoraccess` alone shows the current mode.
+
+## Anti-peeking
+
+Players without `vsdirector.see-underground` only see terrain in replays that the recorded player could see (sky-lit and around their own path). The free camera cannot enter solid ground. This stops cave and base spotting through replays.
+
+## Live spectate
+
+`.director spectate <player> [first|third]` follows a live player. `.director spectate next` / `prev` switches player, `view` toggles first/third person, `inventory` shows their hotbar and backpack (needs `vsdirector.spectate-inventory`). Players in the Spectator game mode get the camera tools on servers running VS Director.
 
 ## Example: cameras only for spectators
 

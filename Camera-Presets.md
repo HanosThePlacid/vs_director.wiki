@@ -31,6 +31,11 @@ The browser remembers **Favourites** (star a preset), **Recent** and **Most used
 | Smart: trailer | A trailer-style cut of the replay |
 | Smart: skip the boring parts | Speeds through quiet stretches |
 | Smart: discovery cuts | Cuts to a player when they find copper, tin or a trader for the first time |
+| Smart: tree felling / mining / hunting | Directs a whole activity, see [[Smart Presets]] |
+| Smart: cave dive / cave cross-section | Follows a trip underground, or films it through the rock |
+| Smart: duel / group arrival / reaction | Multiplayer moments |
+
+All preset cameras keep terrain and plants out of the view on their own. More about smart presets and the new follow options: [[Smart Presets]].
 
 Smart presets need something to find. "Build timelapse" needs changed blocks, "mob chase" needs a chase, "speaker cam" needs recorded voice.
 

@@ -31,6 +31,10 @@
 2. Pick **Follow: chase cam** or **Follow: first-person POV**.
 3. Choose which actor to follow in the element's properties.
 
+## Jumping around faster
+
+Jumps only redo the blocks that changed between the two times, nearby terrain first, the rest while it plays. If a jump still takes long, check Settings → Replay → **Jumping on the timeline** (Fast is the default). See [[Settings Reference]].
+
 ## Stop watching
 
 Press **F10**, or close the replay in the workspace. Everything the replay changed in your view is put back: blocks, entities, terrain.

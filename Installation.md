@@ -5,8 +5,8 @@
 1. Open the ModDB page: https://mods.vintagestory.at/vsdirectorfork
 2. Go to the **Files** tab.
 3. Download the newest file whose game version matches yours:
-   - Vintage Story **1.22.x**: the normal release (for example `vsdirectorfork_1.5.6.zip`).
-   - Vintage Story **1.21.6**: the release tagged 1.21.6 (for example `1.5.5-rc.1`).
+   - Vintage Story **1.22.x**: the normal release (for example `vsdirectorfork_1.5.7.zip`).
+   - Vintage Story **1.21.6**: the release tagged 1.21.6 (for example `1.5.7-rc.12`).
 
 ## Step 2: Install on your computer (client)
 

@@ -14,6 +14,10 @@
 | Export fails to start | Check the FFmpeg path in the export dialog |
 | OBS does not start | Enable WebSocket in OBS, check URL and password, run `.director obs status` |
 | "You do not have permission" on a server | The server runs VS Director and limits features; ask staff (see [[Server Permissions]]) |
+| Jumping on the timeline is slow | Settings → Replay → "Jumping on the timeline" = Fast. `client-debug.log` says why a jump did a full rebuild ("full rebuild instead of incremental seek") |
+| Camera inside rock in caves | Use a follow camera with **Trail camera**, or Smart: cave dive |
+| Leaves or grass block a preset shot | Re-apply the preset (presets from before 1.5.7 lack the terrain check), or tick "Keep camera out of terrain" on the follow keyframe |
+| Held lantern gives no light in a replay | Update to 1.5.7 or newer |
 | Replay files are huge | Keep butterflies off, lower the range below/above, turn on Trim hidden terrain |
 
 ## Reporting a bug

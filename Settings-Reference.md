@@ -16,6 +16,10 @@ Open settings with **Esc → Director settings**, or from the workspace. Setting
 | Apply world snapshot | On | Shows recorded terrain during playback |
 | Hide terrain the replay did not record | On | Hides live land around the recorded area |
 | Show recorded terrain far from you | On | Builds recorded terrain on your computer on servers without VS Director |
+| Jumping on the timeline | Fast | Fast: redo only changed blocks, nearby first. Near only: far terrain only when the camera comes close. Full: rebuild everything (old, slow on big recordings). Exports always use Full |
+| Rebuilt first around the camera and player | 2 chunks | Area restored before playback resumes after a jump |
+| Smaller area when the camera is underground | On | Uses the underground radius and only the camera's own height layers |
+| Rebuilt first underground | 1 chunk | Area restored first when the camera is underground |
 | Spawn ghost actors | On | Shows recorded players and creatures |
 | Free-camera speed / mouse sensitivity | | Free camera feel |
 | Lock input during replay | On | Your character cannot move while watching |
