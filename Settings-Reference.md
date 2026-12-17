@@ -9,7 +9,11 @@ Open settings with **Esc → Director settings**, or from the workspace. Setting
 | Record replay automatically in the background | Off | Keeps a recording running |
 | Terrain capture | View distance | What terrain is recorded: everything loaded, or a radius |
 | Snapshot radius | 4 chunks | Radius when Terrain capture is Radius |
-| Range below / above | 100 blocks | Vertical band of terrain kept |
+| Range below / above | 32 / 64 blocks | Vertical band of terrain recorded around the player. Only affects new recordings |
+| Max actors | 512 | Players, creatures and vehicles recorded at once. Can be changed while recording |
+| Surface only (strict test) | On | Playback shows only the surface chunk + one above per 32x32 area; nothing underground. Exports ignore it |
+| Skip farmland data | On | Farmland block data is not restored in replays (blocks still are) |
+| Start camera at the player | On | Replays without a timeline camera start behind the recording player |
 | Capture butterflies | Off | Records butterflies |
 | Trim hidden terrain when saving | Off | Saves buried blocks as plain rock; smaller files |
 | Capture sounds / particles | On | Records sounds and particles |
@@ -28,6 +32,15 @@ Open settings with **Esc → Director settings**, or from the workspace. Setting
 ## Recording page
 
 OBS WebSocket URL and password, recording frame rate, output folder, FFmpeg path, lock input while recording.
+
+## Offscreen page
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Backend | OBS | Where offscreen video goes: OBS source or direct FFmpeg file |
+| Capture director audio | On | Game sounds heard by the offscreen camera go to the OBS source |
+| Mute other OBS audio | On | Mutes other OBS audio sources while recording |
+| Audio at player | Off | Off: the offscreen camera hears from its own position and direction. On: it hears what your player hears |
 
 ## Interface page
 

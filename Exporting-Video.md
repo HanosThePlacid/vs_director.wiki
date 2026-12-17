@@ -35,4 +35,17 @@ Use OBS when you want to record live play, or your own screen layout.
 4. Press **Ctrl+F9** again or type `.director obs stop`.
 5. `.director obs status` checks the connection.
 
-The companion OBS plugin (https://mods.vintagestory.at/vsdirectorobsplugins) can receive offscreen video and spatial camera audio directly from the game.
+## Offscreen camera with OBS (record a second camera while you play)
+
+The offscreen camera renders a saved camera in the background and sends video and audio to OBS, while you keep playing normally.
+
+1. Download the OBS plugin: https://mods.vintagestory.at/vsdirectorobsplugins
+2. Close OBS. Extract the zip into the OBS install folder (for example `C:\Program Files\obs-studio`). Check that `obs-plugins\64bit\vsdirector-obs.dll` and `data\obs-plugins\vsdirector-obs\locale` now exist.
+3. Start OBS. Help → Log Files → View Current Log must contain `[VS Director] Offscreen video/audio source loaded`.
+4. In OBS: Tools → WebSocket Server Settings → enable the server (port 4455). Show Connect Info → copy the password.
+5. In the game: F9 → Settings → Offscreen: paste the password; URL `ws://127.0.0.1:4455`.
+6. Make a camera: Esc menu → type a camera name → **Create camera**.
+7. Esc menu → pick the camera as source → **Offscreen render**. The "VS Director Offscreen" source appears in OBS and OBS records.
+8. Stop with Esc → **Stop recording**.
+
+**Audio:** by default the camera hears from its own position and direction (sounds to its left come from the left). Turn on Settings → Offscreen → **Audio at player** to hear what your player hears instead. Without VS Director on the server the camera only hears sounds near your player. With it on the server (and the `vsdirector.remote-chunks` privilege) sounds near the camera are forwarded too. `.director offscreenaudio` shows what the camera hears and why.

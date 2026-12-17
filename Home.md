@@ -29,6 +29,14 @@ Read the pages in this order the first time. Each page is a step-by-step walkthr
 15. [[Settings Reference]]: what the important settings do.
 16. [[Troubleshooting]]: common problems and how to fix them.
 
+## What's new in 1.5.8
+
+- **Surface only is on by default.** Replays load only the ground surface (plus one chunk above it for tree tops). Caves and rock underground are not shown. Turn it off for underground footage. See [[Watching a Replay]].
+- Much faster loading and seeking: terrain loads ring by ring from the recording player, chunks restore in parallel, farmland data is skipped. Jumping across a 45 minute replay takes seconds.
+- Up to 512 recorded actors at once (was 256); vehicles kept before creatures.
+- Offscreen camera (OBS) hears from its own position or the player's; music, voice direction and Ricochet gunshots fixed. See [[Exporting Video]].
+- Pausing freezes foliage, water, fog and particles. Timeline drag fixes.
+
 ## What's new in 1.5.7
 
 - 10+ new smart presets: tree felling, mining, hunting, cave dive, cave cross-section, journey, farming, group arrival, reaction, duel, and 3 mood packs. See [[Smart Presets]].
@@ -42,7 +50,7 @@ Read the pages in this order the first time. Each page is a step-by-step walkthr
 
 | What | Needed for |
 | --- | --- |
-| Vintage Story 1.22.x (a separate 1.21.6 build is also published) | Everything |
+| Vintage Story 1.22.x (a separate 1.21.6 / 1.21.7 build is also published) | Everything |
 | VSImGui | Nothing: it is built into the fork, do not install it separately for the fork |
 | FFmpeg | MP4 export |
 | OBS Studio with WebSocket enabled | OBS recording |

@@ -18,6 +18,9 @@
 | Camera inside rock in caves | Use a follow camera with **Trail camera**, or Smart: cave dive |
 | Leaves or grass block a preset shot | Re-apply the preset (presets from before 1.5.7 lack the terrain check), or tick "Keep camera out of terrain" on the follow keyframe |
 | Held lantern gives no light in a replay | Update to 1.5.7 or newer |
+| Caves or underground missing in a replay | Surface only is on (default since 1.5.8). Replay panel → Replay range → untick **Surface only (strict test)** |
+| OBS has no "VS Director Offscreen" source | The OBS plugin is not installed. See [[Exporting Video]] |
+| Offscreen recording misses sounds | `.director offscreenaudio`; update to 1.5.8 (music, voice direction and Ricochet gunshots fixed) |
 | Replay files are huge | Keep butterflies off, lower the range below/above, turn on Trim hidden terrain |
 
 ## Reporting a bug

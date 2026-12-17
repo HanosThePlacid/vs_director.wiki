@@ -31,6 +31,14 @@
 2. Pick **Follow: chase cam** or **Follow: first-person POV**.
 3. Choose which actor to follow in the element's properties.
 
+## Surface only (on by default)
+
+Since 1.5.8 a replay loads only the **ground surface**: for every 32x32 area, the chunk that holds the surface plus the chunk above it, so tree tops are not cut off. Caves, mines and rock under the ground are **not loaded and not shown**.
+
+- **Why:** a long replay of a big base holds thousands of chunks, most of them rock nobody sees. Skipping them means your game does not receive, unpack and build meshes for that rock (a server running VS Director does not even send it). With the other 1.5.8 changes, jumping back and forth in a 45 minute replay went from about half a minute to a few seconds.
+- **Turn it off** when the replay happens underground or you want to fly through caves: replay panel → **Replay range** → untick **Surface only (strict test)**, or Settings → Replay.
+- New versions switch it back on once. Turn it off again after updating if you need it off.
+
 ## Jumping around faster
 
 Jumps only redo the blocks that changed between the two times, nearby terrain first, the rest while it plays. If a jump still takes long, check Settings → Replay → **Jumping on the timeline** (Fast is the default). See [[Settings Reference]].
