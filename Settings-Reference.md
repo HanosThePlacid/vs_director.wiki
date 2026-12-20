@@ -1,12 +1,13 @@
 # Settings Reference
 
-Open settings with **Esc → Director settings**, or from the workspace. Settings are grouped in pages; the search box finds any setting.
+Open settings with **Esc → Director settings**, or from the workspace. Settings are grouped in pages; the search box finds any setting. Hover the **(?)** next to a setting to read what it does.
 
 ## Replay page
 
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Record replay automatically in the background | Off | Keeps a recording running |
+| Save a part file every N minutes | 15 | Long recordings are saved in parts (a crash loses at most one part); parts show and play as one recording. 0 = off |
 | Terrain capture | View distance | What terrain is recorded: everything loaded, or a radius |
 | Snapshot radius | 4 chunks | Radius when Terrain capture is Radius |
 | Range below / above | 32 / 64 blocks | Vertical band of terrain recorded around the player. Only affects new recordings |
@@ -27,7 +28,6 @@ Open settings with **Esc → Director settings**, or from the workspace. Setting
 | Spawn ghost actors | On | Shows recorded players and creatures |
 | Free-camera speed / mouse sensitivity | | Free camera feel |
 | Lock input during replay | On | Your character cannot move while watching |
-| Gun camera sliders | Tuned | See [[Weapon Shots]] |
 
 ## Recording page
 

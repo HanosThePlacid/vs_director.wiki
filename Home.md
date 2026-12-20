@@ -29,6 +29,16 @@ Read the pages in this order the first time. Each page is a step-by-step walkthr
 15. [[Settings Reference]]: what the important settings do.
 16. [[Troubleshooting]]: common problems and how to fix them.
 
+## What's new in 1.5.9
+
+- **(?) next to every option**: hover it to read what the option does (Settings, replay panel, View tab, export, Creation editor).
+- Long recordings are saved in **15-minute parts** but show and play as one recording. If saving fails, a "Replay NOT saved" window offers **Retry save**. See [[Recording a Replay]].
+- Players in replays fixed: no more leaning/lying, invisible (spectator or Dead mod), stuck prone (Downed mod) or flashing far players.
+- View > World: show or hide Survival, Creative and Spectator players.
+- Smart presets ask for a length (30 s to whole recording). See [[Smart Presets]].
+- First-person follow "show hands": hands and item turn with the head.
+- Surface only no longer cuts towers or leaves holes in canyon walls. Editing overlays are hidden in exports.
+
 ## What's new in 1.5.8
 
 - **Surface only is on by default.** Replays load only the ground surface (plus one chunk above it for tree tops). Caves and rock underground are not shown. Turn it off for underground footage. See [[Watching a Replay]].

@@ -21,16 +21,8 @@ All weapon shots keep the horizon level, never go inside terrain, and do not hid
 3. Click **Add element**, open the **Weapon** category.
 4. Pick **Weapon: locked to blade, FOV 90** to start.
 5. In the properties, choose the actor if the replay has more than one player.
-6. Play. If the camera sits too close or too far for a gun, tune it as below.
+6. Play.
 
-## Tuning gun cameras
+## Gun camera placement
 
-Settings → Replay has sliders for each lens (FOV 40, 90 and 115), separately for **long guns** and **handguns**, and separately for **locked on top** and **locked to blade**:
-
-- distance past the muzzle,
-- distance off the side or top,
-- extra height,
-- tilt up,
-- left/right turn.
-
-The defaults are already tuned. Change one slider at a time and replay the shot.
+The camera position for each lens (FOV 40, 90 and 115), for long guns and handguns, locked on top or to the blade, is tuned and built in since 1.5.9 (the old sliders were removed).

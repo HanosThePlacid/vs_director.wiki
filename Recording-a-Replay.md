@@ -10,7 +10,9 @@ A replay is not a video. It stores what happened: positions, animations, held it
 4. Press **Alt+S** (or `F10`, or `.director replay stop`) to stop and save.
 5. Press **F9** to open the workspace. The replay is at the top of the replay list.
 
-If you do not give a name, the replay is named `Replay <date>-<time>`.
+If you do not give a name, the replay is named `Replay yyyy-MM-dd-HH:mm:ss`.
+
+Long recordings are saved in parts every 15 minutes (Settings > Replay). The parts appear and play as one recording. If a save fails (disk full, folder blocked), a **Replay NOT saved** window appears: fix the problem and click **Retry save**; the recording stays in memory until then.
 
 ## What gets recorded
 
@@ -42,7 +44,7 @@ Settings → Replay → **Record replay automatically in the background** keeps 
 
 ## Where replays are stored
 
-`VintagestoryData/ModData/VSDirector/Replays/<world id>/`. Each replay is a `.vsdreplay` file plus small `.meta.json` and `.timeline.json` files that hold your edits. Copy all files with the same name to move a replay to another computer.
+`VintagestoryData/ModData/VSDirector/Replays/<server name>_<date>_<id>/` (one folder per world). Each replay is a `.vsdreplay` file plus small `.meta.json` and `.timeline.json` files that hold your edits. Copy all files with the same name to move a replay to another computer.
 
 ## Auto highlights
 
